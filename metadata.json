@@ -1,0 +1,6 @@
+{
+  "name": "GeoTrack Pro - Rastreamento em Tempo Real",
+  "description": "Sistema inteligente de rastreamento híbrido com visão em tempo real, histórico de rotas e gestão de frota.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["realtime_tracking", "fleet_management", "pwa"]
+}
